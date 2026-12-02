@@ -14,10 +14,10 @@ public:
     if(cursum==target){
         return cursum;
     }
-    else if(curdiff<closediff){
+    if(curdiff<closediff){
         closesum=cursum;
     }
-    else if(cursum>target){
+    if(cursum>target){
         k--;
     }else{
         j++;
